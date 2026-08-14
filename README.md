@@ -32,7 +32,7 @@ JUNIOR (JNR) ERC-20 token, and mint/transfer ERC-721 NFTs on Sepolia.
    NEXT_PUBLIC_ETHERSCAN_API_KEY=your_key
    ```
 
-   The Solidity sources live in `contracts/contracts/` (`JuniorToken.sol` and `CryptoHubNFT.sol`).
+   The Solidity sources are `contracts/tokens/JuniorToken.sol` and `contracts/nft/CryptoHubNFT.sol`.
    There is no build tooling — deploy them from Remix and paste the deployed addresses into the
    env file. Skip this step if you already have deployed addresses.
 
